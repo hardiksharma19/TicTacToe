@@ -1,0 +1,4 @@
+<resources>
+    <color name="button_pressed">#FFFFFF</color> <!-- White on click -->
+    <color name="button_win">#4CAF50</color>     <!-- Green for winner -->
+</resources>
